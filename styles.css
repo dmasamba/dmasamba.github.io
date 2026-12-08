@@ -642,6 +642,11 @@ main section {
     color: var(--accent);
 }
 
+.pub-status-label {
+    font-size: 17px;
+    line-height: 1.25;
+}
+
 .pub-list {
     display: grid;
     gap: 12px;
